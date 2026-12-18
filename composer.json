@@ -23,6 +23,12 @@
       "Fei\\Service\\Translate\\": "src"
     }
   },
+  "repositories": [
+    {
+      "type": "git",
+      "url": "https://github.com/flash-global/entities.git"
+    }
+  ],
   "require": {
     "php": "^8.1",
     "league/fractal": "^0.20.2 || ^0.21.0",
