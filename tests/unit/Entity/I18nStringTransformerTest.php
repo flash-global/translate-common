@@ -9,7 +9,7 @@ class I18nStringTransformerTest extends Unit
 {
     public function testTransform()
     {
-        $i18nStringMock = $this->getMockBuilder(I18nString::class)->setMethods([
+        $i18nStringMock = $this->getMockBuilder(I18nString::class)->onlyMethods([
             'getId',
             'getCreatedAt',
             'getLang',

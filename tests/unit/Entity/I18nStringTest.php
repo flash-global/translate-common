@@ -9,6 +9,8 @@ use Fei\Service\Translate\Entity\I18nString;
  */
 class I18nStringTest extends Unit
 {
+    use \LegacyAttributeAssertions;
+
     public function testIdAccessors()
     {
         $i18nString = new I18nString();
