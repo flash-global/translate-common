@@ -32,7 +32,7 @@
   "require": {
     "php": "^8.1",
     "league/fractal": "^0.20.2 || ^0.21.0",
-    "fei/entities": "dev-migration-php-8.5",
+    "fei/entities": "^3.0",
     "squizlabs/php_codesniffer": "^3.13 || ^4.0"
   },
   "require-dev": {
