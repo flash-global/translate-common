@@ -2,7 +2,7 @@
 namespace Tests\Translate\Validator;
 
 use Codeception\Test\Unit;
-use Codeception\Util\Stub;
+use Codeception\Stub;
 use Fei\Entity\AbstractEntity;
 use Fei\Entity\Validator\Exception;
 use Fei\Service\Translate\Entity\I18nString;
@@ -30,7 +30,7 @@ class I18nStringValidatorTest extends Unit
     {
         $validator = new I18nStringValidator();
 
-        $this->setExpectedException(Exception::class);
+        $this->expectException(Exception::class);
         //$this->expectExceptionMessage('The entity to validate must be an instance of ' . I18nString::class);
 
         $validator->validate(new Stub2);
@@ -39,7 +39,7 @@ class I18nStringValidatorTest extends Unit
     public function testValidateCreatedAt()
     {
         $validatorStub = Stub::make(I18nStringValidator::class, [
-            'addError' => Stub::exactly(2)
+            'addError' => \Codeception\Stub\Expected::exactly(2)
         ], $this);
 
         $this->assertTrue($validatorStub->validateCreatedAt(new \DateTime()));
@@ -52,7 +52,7 @@ class I18nStringValidatorTest extends Unit
     public function testValidateLang()
     {
         $validatorStub = Stub::make(I18nStringValidator::class, [
-            'addError' => Stub::exactly(5)
+            'addError' => \Codeception\Stub\Expected::exactly(5)
         ], $this);
 
         $this->assertTrue($validatorStub->validateLang('fr_FR'));
@@ -69,7 +69,7 @@ class I18nStringValidatorTest extends Unit
     public function testValidateKey()
     {
         $validatorStub = Stub::make(I18nStringValidator::class, [
-            'addError' => Stub::exactly(2)
+            'addError' => \Codeception\Stub\Expected::exactly(2)
         ], $this);
 
         $this->assertTrue($validatorStub->validateKey('KEY'));
@@ -81,7 +81,7 @@ class I18nStringValidatorTest extends Unit
     public function testValidateNamespace()
     {
         $validatorStub = Stub::make(I18nStringValidator::class, [
-            'addError' => Stub::exactly(4)
+            'addError' => \Codeception\Stub\Expected::exactly(4)
         ], $this);
 
         $this->assertTrue($validatorStub->validateNamespace('/My/Namespace'));
@@ -95,7 +95,7 @@ class I18nStringValidatorTest extends Unit
     public function testValidateContent()
     {
         $validatorStub = Stub::make(I18nStringValidator::class, [
-            'addError' => Stub::exactly(1)
+            'addError' => \Codeception\Stub\Expected::exactly(1)
         ], $this);
 
         $this->assertTrue($validatorStub->validateContent('My Content'));
